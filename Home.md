@@ -1,1 +1,1 @@
-not allow
+allow
