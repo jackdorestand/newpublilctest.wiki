@@ -1,1 +1,1 @@
-allowasd
+allow
